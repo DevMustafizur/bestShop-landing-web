@@ -1,0 +1,124 @@
+:root {
+    --primary-color: #ff6b6b;
+    --secondary-color: #794afa;
+    --secondary-dark-color: #453c5d;
+
+    --white-color: #ffffff;
+    --light-bg-color: #f2f3f5;
+    --border-color: #e5e8ec;
+    --dark-color: #0a021c;
+
+    --font-small: 13px;
+    --font-smaller: 11px;
+
+
+    --percent100: 100%;
+    --percent50: 50%;
+
+}
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+header {}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    width: 90%;
+}
+
+#header .main_header.mobile_hide {
+    display: none;
+}
+
+
+@media screen and (min-width:1024px) {
+    #header .main_header {
+        background-color: gray;
+    }
+
+    #header .main_header.mobile_hide {
+        display: block;
+    }
+
+    #header .main_header .wrapper {
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+        padding-top: 17px;
+    }
+    #header .main_header .dep_category{
+        position: relative;
+    }
+
+    .dep_head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 310px;
+        background-color: red;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+        padding: 15px;
+    }
+    .dep_menu{
+        position: absolute;
+        max-width: 310px;
+        width: 100%;
+        box-shadow: 0px 0px 0px 1px rgba(0, 0, 0, .1);
+    }
+    .dep_menu li{
+        padding: 20px 14px;
+        border-bottom: 1px solid rgba(0, 0, 0, .1);
+    }
+
+    .dep_head .dep_details {
+        color: white;
+        font-size: 12px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .dep_head a {
+        color: white;
+    }
+
+    .right {
+        flex: 1;
+    }
+
+    .right .search {
+        display: flex;
+    }
+
+    .right .search input {
+        width: 100%;
+        padding: 12px;
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+        border: none;
+        outline: none;
+        font-size: 16px;
+    }
+
+    .right .search button {
+        padding: 6px 25px;
+        border: none;
+        outline: none;
+        border-top-right-radius: 5px;
+        border-bottom-right-radius: 5px;
+        background-color: red;
+        color: white;
+        cursor: pointer;
+    }
+
+}
