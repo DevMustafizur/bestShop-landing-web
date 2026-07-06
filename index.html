@@ -20,82 +20,147 @@
 </head>
 
 <body>
-    <header id="header">
-        <div class="main_header mobile_hide">
+    <header class="header" id="header">
+        <section class="header_main mobile_hide">
             <div class="container">
-                <div class="wrapper">
-                    <div class="left">
-                        <div class="dep_category">
-                            <div class="dep_head">
-                                <div class="dep_details">
-                                    <h4>All Department</h4>
-                                    <p>Total 2000 products</p>
-                                </div>
-                                <a href=""><i class="fa-solid fa-bars-staggered"></i></a>
+                <div class="wrapper flexitem">
+                    <!-- Category Sidebar -->
+                    <aside class="left">
+                        <div class="dpt_category">
+                            <div class="dpt_head">
+                                <h4 class="main_text">All Department</h4>
+                                <p class="mini_text">Total 2000 Products</p>
+                                <i class="fa-solid fa-bars-staggered category-sidebar__toggle"></i>
                             </div>
-                            <div class="dep_menu">
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Beauty</span>
-                                        <i class="fa-solid fa-greater-than small_icon"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-microchip small_icon"></i>Electronic</span>
-                                        <i class="fa-solid fa-greater-than small_icon"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Women's Fashion</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Men's Fashion</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Boys Fashion</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Sports</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Home and Kitchen</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="">
-                                        <span><i class="fa-solid fa-bahai small_icon" ></i>Best Seller</span>
-                                        <i class="icon_small"></i>
-                                    </a>
-                                </li>
-                            </div>
+                           <nav class="category-sidebar__nav">
+                                <ul class="category-sidebar__list">
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Beauty
+                                            </span>
+                                            <i class="fa-solid fa-chevron-right small-icon"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-microchip small-icon"></i>
+                                                Electronic
+                                            </span>
+                                            <i class="fa-solid fa-chevron-right small-icon"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Women's Fashion
+                                            </span>
+                                            <i class="fa-solid fa-chevron-right small-icon"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Men's Fashion
+                                            </span>
+                                        </a>
+                                    </li>
+
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                girls's Fashion
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Boys Fashion
+                                            </span>
+                                        </a>
+                                    </li>
+
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Health & Household
+                                            </span>
+                                        </a>
+                                    </li>
+
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Pet Supplles
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Sports
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Home & Kitchen
+                                            </span>
+                                            <i class="fa-solid fa-chevron-right small-icon"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="category-sidebar__item">
+                                        <a href="#" class="category-sidebar__link">
+                                            <span class="category-sidebar__text">
+                                                <i class="fa-solid fa-bahai small-icon"></i>
+                                                Best Seller
+                                            </span>
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </nav> 
                         </div>
-                    </div>
+                    </aside>
+                    <!-- Search -->
                     <div class="right">
-                        <div class="search">
-                            <i></i>
-                            <input type="text" placeholder="Search for products">
-                            <button>Search</button>
+                        <div class="search_box">
+                            <form action="" class="search">
+                                <span> <i class="fa-brands fa-sistrix search-form__icon"></i></span>
+                                <input type="text" class="search-form__input" placeholder="Search for products">
+                                <button type="submit" class="search-form__button">Search</button>
+                            </form>
                         </div>
-                    </div>
+                    </div> 
                 </div>
             </div>
-        </div>
+        </section>
     </header>
+    <main id="main">
+
+    </main>
 </body>
 
 </html>
